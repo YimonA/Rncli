@@ -2,6 +2,8 @@ import React from 'react'
 import { StyleSheet, View } from 'react-native'
 import Authenticate from './Authenticate'
 import UnAuthenticate from './UnAuthenticate'
+import { useSelector } from 'react-redux'
+import { RootState } from './stores/store'
 
 // swift  ios  ( objective-c) .swift
 // kotlin android ( java) .kt
@@ -10,10 +12,11 @@ const App = () => {
 	// mapbox/
 	// use authsystem
 	//  push notification
-	const isAuth = false
+	
+	const user=useSelector((state:RootState)=>state.user)
 	return (
 		<View style={styles.container}>
-			{isAuth ? <Authenticate /> : <UnAuthenticate />}
+			{user?.user ? <Authenticate /> : <UnAuthenticate />}
 		</View>
 	)
 }

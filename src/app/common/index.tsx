@@ -1,3 +1,7 @@
 export { default as CCustomBar } from './CCustomBar'
 export { default as CBackground } from './CBackground'
 export { default as CHeaderBar } from './CHeaderBar'
+export { default as CBtn } from './CBtn'
+export { default as CInput } from './CInput'
+export { default as CErrTxt } from './CErrTxt'
+export { default as CAuthTitle } from './CAuthTitle'

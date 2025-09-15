@@ -23,7 +23,7 @@ const CHeaderBar = ({ detail = true, hLeftTitle = '' }) => {
           <Text style={{ fontSize: 12 }}>Back</Text>
         </TouchableOpacity>
       ) : hLeftTitle ? (
-        <Text>{hLeftTitle}</Text>
+        <Text style={styles.txt}>{hLeftTitle}</Text>
       ) : null}
     </View>
   );
@@ -42,6 +42,10 @@ const styles = StyleSheet.create({
     height: 30,
     justifyContent: 'center',
     alignItems: 'center',
+  },
+  txt: {
+    fontSize: 24,
+    fontWeight: '600',
   },
 });
 
